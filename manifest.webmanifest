@@ -1,0 +1,24 @@
+{
+  "name": "BOOP! Cat Nose Clicker",
+  "short_name": "BOOP!",
+  "description": "Boop cute cats and unlock your collection.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff1f5",
+  "theme_color": "#e96391",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
